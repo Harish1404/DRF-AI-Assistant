@@ -9,4 +9,7 @@ langchain-groq
 
 langgraph
 
+sqlalchemy 
+asyncpg 
+pgvector
 
